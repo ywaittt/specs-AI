@@ -1,0 +1,39 @@
+{
+  "vehicle_summary": {
+    "vin": "VR3F3DGZTLY028790",
+    "make": "Peugeot",
+    "model": "508",
+    "model_year": 2020,
+    "variant_summary": "2020 Peugeot 508 1.6 gasoline automatic (178 HP)"
+  },
+  "official_status": {
+    "open_recalls_found": false,
+    "notes": "No VIN-specific official recall was confirmed from the currently integrated sources. Coverage may vary by country."
+  },
+  "findings": [
+    {
+      "component": "transmission",
+      "issue_label": "Potential recurring automatic transmission issue in related configuration family",
+      "relevance": "possibly_relevant",
+      "confidence": 0.66,
+      "severity": "medium",
+      "why": "Evidence overlaps with the same model family and transmission type, but exact variant coverage is incomplete.",
+      "recommended_check": "Inspect for shift hesitation, harsh engagement, and service history related to transmission software or hardware updates.",
+      "evidence_ids": ["ev_014", "ev_018"]
+    }
+  ],
+  "weak_signals": [
+    "Scattered owner reports mention infotainment instability, but current evidence is too weak for a supported finding."
+  ],
+  "inspection_checklist": [
+    "Check recall status with brand/dealer channels for the target country.",
+    "Inspect transmission behaviour during cold and warm driving.",
+    "Review fuel system and engine service history.",
+    "Scan for stored fault codes.",
+    "Verify software update and service campaign history."
+  ],
+  "evidence_quality_notes": [
+    "Official source coverage may be incomplete for Europe-specific VINs.",
+    "Some findings are based on family-level rather than exact-variant matching."
+  ]
+}

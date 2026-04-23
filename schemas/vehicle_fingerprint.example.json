@@ -1,0 +1,25 @@
+{
+  "vin": "VR3F3DGZTLY028790",
+  "make": "Peugeot",
+  "model": "508",
+  "model_year": 2020,
+  "body": "Hatchback/Liftback/Notchback",
+  "fuel_type": "Gasoline",
+  "engine_cc": 1598,
+  "engine_hp": 178,
+  "engine_kw": 133,
+  "engine_code": "5G06",
+  "transmission": "Automatic",
+  "gears": 8,
+  "drive": "Front-wheel drive",
+  "trim": null,
+  "market_country": null,
+  "search_tokens": [
+    "peugeot 508 2020",
+    "peugeot 508 1.6 gasoline automatic",
+    "peugeot 508 178hp"
+  ],
+  "raw_fields": {
+    "decode_source": "vincario"
+  }
+}

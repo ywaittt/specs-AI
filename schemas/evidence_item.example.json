@@ -1,0 +1,25 @@
+{
+  "evidence_id": "ev_001",
+  "source_tier": "A",
+  "source_type": "official_recall",
+  "source_name": "Example Regulator",
+  "url": "https://example.org/recall/123",
+  "title": "Fuel system issue may cause stalling",
+  "published_at": "2025-02-01",
+  "component": "fuel_system",
+  "issue_type": "stalling",
+  "summary": "Official notice describing a fuel system defect affecting a defined configuration scope.",
+  "raw_excerpt": "Vehicles may stall due to ...",
+  "affected_scope": {
+    "make": "Peugeot",
+    "model": "508",
+    "model_years": [2020],
+    "engine": "1.6 gasoline",
+    "transmission": "automatic"
+  },
+  "match_level": "exact_variant",
+  "match_score": 0.91,
+  "source_quality_score": 1.0,
+  "recency_score": 0.82,
+  "severity_hint": "high"
+}
