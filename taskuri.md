@@ -1,8 +1,8 @@
 # Starter Task List
 
 ## Immediate
-- [ ] create repo structure - NOT checked
-- [ ] add canonical schemas from this starter pack - check
+- [x] create repo structure - NOT checked
+- [x] add canonical schemas from this starter pack
 - [ ] build fixture folder with 3 to 5 real sample VIN decode payloads
 - [ ] implement the vehicle normalizer
 - [ ] write unit tests for normalization 
